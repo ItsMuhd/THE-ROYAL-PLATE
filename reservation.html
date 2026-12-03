@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reservations | THE ROYAL PLATE</title>
+
+    <meta name="description" content="Reserve your table at THE ROYAL PLATE and enjoy an exceptional dining experience.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+
+    <div class="header-container">
+
+        <a href="index.html" class="logo">
+            THE <span>ROYAL</span> PLATE
+        </a>
+
+        <button class="menu-toggle" aria-label="Open navigation">
+            ☰
+        </button>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">Our Story</a>
+            <a href="menu.html">Our Menu</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="reservation.html" class="active">Reservations</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html">My Cart 🛒</a>
+        </nav>
+
+    </div>
+
+</header>
+
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+
+    <div class="page-hero-content">
+
+        <span class="eyebrow">YOUR TABLE AWAITS</span>
+
+        <h1>Make a Reservation</h1>
+
+        <p>
+            Every memorable dining experience begins with a reservation.
+            Let us prepare something special for you.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- RESERVATION SECTION -->
+<section class="reservation-section">
+
+    <div class="reservation-intro">
+
+        <span class="eyebrow">EXPERIENCE ROYAL HOSPITALITY</span>
+
+        <h2>Reserve Your Experience</h2>
+
+        <p>
+            Whether it's a romantic dinner, family gathering,
+            birthday celebration or business meeting,
+            we look forward to welcoming you.
+        </p>
+
+    </div>
+
+
+    <div class="reservation-layout">
+
+        <!-- FORM -->
+        <div class="reservation-form-container">
+
+            <form id="reservationForm" class="reservation-form">
+
+                <div class="form-heading">
+                    <h3>Booking Details</h3>
+                    <p>Please complete the information below.</p>
+                </div>
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="guestName">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="guestName"
+                            placeholder="Enter your full name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="guestPhone">Phone Number</label>
+
+                        <input
+                            type="tel"
+                            id="guestPhone"
+                            placeholder="Enter your phone number"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="guestEmail">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="guestEmail"
+                        placeholder="Enter your email address"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="bookingDate">Reservation Date</label>
+
+                        <input
+                            type="date"
+                            id="bookingDate"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="bookingTime">Preferred Time</label>
+
+                        <input
+                            type="time"
+                            id="bookingTime"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="guestCount">Number of Guests</label>
+
+                        <select id="guestCount" required>
+
+                            <option value="">Select guests</option>
+                            <option value="1">1 Guest</option>
+                            <option value="2">2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="5">5 Guests</option>
+                            <option value="6">6 Guests</option>
+                            <option value="7">7 Guests</option>
+                            <option value="8">8 Guests</option>
+                            <option value="9">9 Guests</option>
+                            <option value="10">10 Guests</option>
+                            <option value="More than 10">More than 10</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="occasion">Special Occasion</label>
+
+                        <select id="occasion">
+
+                            <option value="Regular Dining">Regular Dining</option>
+                            <option value="Birthday">Birthday</option>
+                            <option value="Anniversary">Anniversary</option>
+                            <option value="Business Meeting">Business Meeting</option>
+                            <option value="Family Gathering">Family Gathering</option>
+                            <option value="Romantic Dinner">Romantic Dinner</option>
+                            <option value="Other">Other</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="specialRequest">Special Requests</label>
+
+                    <textarea
+                        id="specialRequest"
+                        rows="5"
+                        placeholder="Any special arrangements or requests?"
+                    ></textarea>
+
+                </div>
+
+
+                <button type="submit" class="reservation-submit">
+                    CONFIRM RESERVATION REQUEST →
+                </button>
+
+                <p class="form-note">
+                    Your booking request will be sent to our WhatsApp.
+                    Our team will contact you to confirm availability.
+                </p>
+
+            </form>
+
+        </div>
+
+
+        <!-- RESERVATION INFORMATION -->
+        <aside class="reservation-information">
+
+            <div class="reservation-info-image"></div>
+
+            <div class="reservation-info-content">
+
+                <span class="eyebrow">THE ROYAL EXPERIENCE</span>
+
+                <h3>More Than Just Dining</h3>
+
+                <p>
+                    Enjoy a welcoming atmosphere, carefully prepared
+                    dishes and exceptional hospitality.
+                </p>
+
+
+                <div class="reservation-benefit">
+
+                    <span>✦</span>
+
+                    <div>
+                        <h4>Elegant Atmosphere</h4>
+                        <p>A beautiful setting for memorable moments.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="reservation-benefit">
+
+                    <span>✦</span>
+
+                    <div>
+                        <h4>Exceptional Cuisine</h4>
+                        <p>Explore Nigerian and international flavours.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="reservation-benefit">
+
+                    <span>✦</span>
+
+                    <div>
+                        <h4>Special Celebrations</h4>
+                        <p>Make your important occasions memorable.</p>
+                    </div>
+
+                </div>
+
+
+                <a href="menu.html" class="reservation-menu-link">
+                    EXPLORE OUR MENU →
+                </a>
+
+            </div>
+
+        </aside>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+    <div class="footer-container">
+
+        <div class="footer-brand">
+
+            <h2>THE ROYAL PLATE</h2>
+
+            <p>
+                A celebration of exceptional taste,
+                elegance and unforgettable dining experiences.
+            </p>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+            <a href="about.html">Our Story</a>
+            <a href="menu.html">Our Menu</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="reservation.html">Reservations</a>
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+
+        <div class="footer-contact">
+
+            <h3>Contact Us</h3>
+
+            <p>WhatsApp: 08163254986</p>
+
+            <p>
+                Email: sunusimuhammadabdulbaki@gmail.com
+            </p>
+
+            <a
+                href="https://wa.me/2348163254986"
+                target="_blank"
+                rel="noopener"
+            >
+                Chat With Us →
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            © <span id="year"></span> THE ROYAL PLATE.
+            All Rights Reserved.
+        </p>
+
+        <p>DESIGNED BY NEXORA STUDIO</p>
+
+    </div>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

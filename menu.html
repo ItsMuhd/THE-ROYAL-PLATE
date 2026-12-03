@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Menu | THE ROYAL PLATE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container header-container">
+        <a href="index.html" class="logo">THE <span>ROYAL</span> PLATE</a>
+
+        <button class="menu-toggle" id="menuToggle">☰</button>
+
+        <nav id="navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">Our Story</a>
+            <a href="menu.html" class="active">Our Menu</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="reservation.html">Reservations</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html">My Cart 🛒</a>
+        </nav>
+    </div>
+</header>
+
+<section class="page-hero">
+    <div class="container">
+        <p class="section-subtitle">A WORLD OF FLAVOUR</p>
+        <h1>Explore Our Menu</h1>
+        <p>Discover delicious Nigerian favourites and international classics.</p>
+    </div>
+</section>
+
+<main class="page-content">
+
+    <section class="container menu-section">
+
+        <div class="section-heading">
+            <p class="section-subtitle">MADE WITH PASSION</p>
+            <h2>Our Delicious Selection</h2>
+            <p>Choose your favourite meal and add it to your cart.</p>
+        </div>
+
+        <div class="menu-controls">
+            <input
+                type="search"
+                id="foodSearch"
+                placeholder="Search for a meal..."
+            >
+
+            <select id="foodCategory">
+                <option value="all">All Foods</option>
+                <option value="nigerian">Nigerian Cuisine</option>
+                <option value="international">International Cuisine</option>
+                <option value="grills">Grills & Fast Food</option>
+                <option value="desserts">Desserts & Drinks</option>
+            </select>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+
+            <!-- NIGERIAN FOOD -->
+
+            <article class="food-card" data-category="nigerian">
+                <img src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=700" alt="Jollof Rice">
+                <div class="food-info">
+                    <span class="food-category">Nigerian</span>
+                    <h3>Nigerian Jollof Rice</h3>
+                    <p>Classic party-style jollof rice with rich tomato flavour.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦4,500</strong>
+                        <button class="add-cart-button" data-id="1" data-name="Nigerian Jollof Rice" data-price="4500" data-image="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="nigerian">
+                <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=700" alt="Fried Rice">
+                <div class="food-info">
+                    <span class="food-category">Nigerian</span>
+                    <h3>Nigerian Fried Rice</h3>
+                    <p>Colourful fried rice prepared with vegetables and seasoning.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦5,000</strong>
+                        <button class="add-cart-button" data-id="2" data-name="Nigerian Fried Rice" data-price="5000" data-image="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="nigerian">
+                <img src="https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?w=700" alt="Egusi Soup">
+                <div class="food-info">
+                    <span class="food-category">Nigerian</span>
+                    <h3>Egusi Soup & Pounded Yam</h3>
+                    <p>Traditional melon seed soup served with soft pounded yam.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦7,500</strong>
+                        <button class="add-cart-button" data-id="3" data-name="Egusi Soup and Pounded Yam" data-price="7500" data-image="https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="nigerian">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700" alt="Pepper Soup">
+                <div class="food-info">
+                    <span class="food-category">Nigerian</span>
+                    <h3>Goat Meat Pepper Soup</h3>
+                    <p>Hot and aromatic Nigerian pepper soup with traditional spices.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦6,000</strong>
+                        <button class="add-cart-button" data-id="4" data-name="Goat Meat Pepper Soup" data-price="6000" data-image="https://images.unsplash.com/photo-1547592180-85f173990554?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="nigerian">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=700" alt="Suya">
+                <div class="food-info">
+                    <span class="food-category">Nigerian</span>
+                    <h3>Nigerian Beef Suya</h3>
+                    <p>Grilled beef coated with traditional suya spice.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦5,500</strong>
+                        <button class="add-cart-button" data-id="5" data-name="Nigerian Beef Suya" data-price="5500" data-image="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="nigerian">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700" alt="Efo Riro">
+                <div class="food-info">
+                    <span class="food-category">Nigerian</span>
+                    <h3>Efo Riro & Amala</h3>
+                    <p>Rich Yoruba vegetable soup served with smooth amala.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦6,500</strong>
+                        <button class="add-cart-button" data-id="6" data-name="Efo Riro and Amala" data-price="6500" data-image="https://images.unsplash.com/photo-1547592180-85f173990554?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="nigerian">
+                <img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?w=700" alt="Moi Moi">
+                <div class="food-info">
+                    <span class="food-category">Nigerian</span>
+                    <h3>Moi Moi</h3>
+                    <p>Steamed bean pudding prepared with delicious spices.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦2,500</strong>
+                        <button class="add-cart-button" data-id="7" data-name="Moi Moi" data-price="2500" data-image="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="nigerian">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700" alt="Beans and Plantain">
+                <div class="food-info">
+                    <span class="food-category">Nigerian</span>
+                    <h3>Beans & Fried Plantain</h3>
+                    <p>Soft cooked beans served with sweet golden plantain.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦4,000</strong>
+                        <button class="add-cart-button" data-id="8" data-name="Beans and Fried Plantain" data-price="4000" data-image="https://images.unsplash.com/photo-1547592180-85f173990554?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="nigerian">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=700" alt="Asun">
+                <div class="food-info">
+                    <span class="food-category">Nigerian</span>
+                    <h3>Spicy Goat Meat Asun</h3>
+                    <p>Smoky grilled goat meat tossed in spicy pepper sauce.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦7,000</strong>
+                        <button class="add-cart-button" data-id="9" data-name="Spicy Goat Meat Asun" data-price="7000" data-image="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="nigerian">
+                <img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?w=700" alt="Akara">
+                <div class="food-info">
+                    <span class="food-category">Nigerian</span>
+                    <h3>Akara & Pap</h3>
+                    <p>Fresh bean cakes served with smooth traditional pap.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦3,000</strong>
+                        <button class="add-cart-button" data-id="10" data-name="Akara and Pap" data-price="3000" data-image="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="nigerian">
+                <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=700" alt="Ofada Rice">
+                <div class="food-info">
+                    <span class="food-category">Nigerian</span>
+                    <h3>Ofada Rice & Ayamase</h3>
+                    <p>Local rice served with rich green pepper sauce.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦6,500</strong>
+                        <button class="add-cart-button" data-id="11" data-name="Ofada Rice and Ayamase" data-price="6500" data-image="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="nigerian">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700" alt="Banga Soup">
+                <div class="food-info">
+                    <span class="food-category">Nigerian</span>
+                    <h3>Banga Soup & Starch</h3>
+                    <p>Traditional palm fruit soup with delicious local flavour.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦7,000</strong>
+                        <button class="add-cart-button" data-id="12" data-name="Banga Soup and Starch" data-price="7000" data-image="https://images.unsplash.com/photo-1547592180-85f173990554?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="nigerian">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700" alt="Edikang Ikong">
+                <div class="food-info">
+                    <span class="food-category">Nigerian</span>
+                    <h3>Edikang Ikong Soup</h3>
+                    <p>Nutritious vegetable soup inspired by Cross River cuisine.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦7,500</strong>
+                        <button class="add-cart-button" data-id="13" data-name="Edikang Ikong Soup" data-price="7500" data-image="https://images.unsplash.com/photo-1547592180-85f173990554?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="nigerian">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=700" alt="Grilled Fish">
+                <div class="food-info">
+                    <span class="food-category">Nigerian</span>
+                    <h3>Grilled Tilapia Fish</h3>
+                    <p>Fresh tilapia grilled with pepper and special seasoning.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦9,000</strong>
+                        <button class="add-cart-button" data-id="14" data-name="Grilled Tilapia Fish" data-price="9000" data-image="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="nigerian">
+                <img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?w=700" alt="Nkwobi">
+                <div class="food-info">
+                    <span class="food-category">Nigerian</span>
+                    <h3>Nkwobi</h3>
+                    <p>Traditional spicy cow foot delicacy with rich sauce.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦6,500</strong>
+                        <button class="add-cart-button" data-id="15" data-name="Nkwobi" data-price="6500" data-image="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- INTERNATIONAL FOOD -->
+
+            <article class="food-card" data-category="international">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=700" alt="Pizza">
+                <div class="food-info">
+                    <span class="food-category">International</span>
+                    <h3>Classic Chicken Pizza</h3>
+                    <p>Freshly baked pizza topped with chicken and melted cheese.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦8,500</strong>
+                        <button class="add-cart-button" data-id="16" data-name="Classic Chicken Pizza" data-price="8500" data-image="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="international">
+                <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=700" alt="Burger">
+                <div class="food-info">
+                    <span class="food-category">International</span>
+                    <h3>Royal Beef Burger</h3>
+                    <p>Juicy beef burger with fresh vegetables and special sauce.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦7,000</strong>
+                        <button class="add-cart-button" data-id="17" data-name="Royal Beef Burger" data-price="7000" data-image="https://images.unsplash.com/photo-1550547660-d9450f859349?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="international">
+                <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=700" alt="Pasta">
+                <div class="food-info">
+                    <span class="food-category">International</span>
+                    <h3>Creamy Alfredo Pasta</h3>
+                    <p>Italian-style pasta in a smooth creamy sauce.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦8,000</strong>
+                        <button class="add-cart-button" data-id="18" data-name="Creamy Alfredo Pasta" data-price="8000" data-image="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="international">
+                <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=700" alt="Spaghetti">
+                <div class="food-info">
+                    <span class="food-category">International</span>
+                    <h3>Spaghetti Bolognese</h3>
+                    <p>Italian spaghetti served with rich tomato meat sauce.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦8,500</strong>
+                        <button class="add-cart-button" data-id="19" data-name="Spaghetti Bolognese" data-price="8500" data-image="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="international">
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=700" alt="Salad">
+                <div class="food-info">
+                    <span class="food-category">International</span>
+                    <h3>Fresh Garden Salad</h3>
+                    <p>A refreshing mix of fresh vegetables and dressing.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦5,000</strong>
+                        <button class="add-cart-button" data-id="20" data-name="Fresh Garden Salad" data-price="5000" data-image="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="international">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700" alt="Chicken Curry">
+                <div class="food-info">
+                    <span class="food-category">International</span>
+                    <h3>Chicken Curry & Rice</h3>
+                    <p>Tender chicken in a delicious curry sauce served with rice.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦8,000</strong>
+                        <button class="add-cart-button" data-id="21" data-name="Chicken Curry and Rice" data-price="8000" data-image="https://images.unsplash.com/photo-1547592180-85f173990554?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="international">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=700" alt="Steak">
+                <div class="food-info">
+                    <span class="food-category">International</span>
+                    <h3>Grilled Beef Steak</h3>
+                    <p>Grilled steak served with a delicious side dish.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦15,000</strong>
+                        <button class="add-cart-button" data-id="22" data-name="Grilled Beef Steak" data-price="15000" data-image="https://images.unsplash.com/photo-1544025162-d76694265947?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="international">
+                <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=700" alt="Ramen">
+                <div class="food-info">
+                    <span class="food-category">International</span>
+                    <h3>Japanese Ramen</h3>
+                    <p>Warm noodle soup with vegetables and savoury broth.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦9,500</strong>
+                        <button class="add-cart-button" data-id="23" data-name="Japanese Ramen" data-price="9500" data-image="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="international">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700" alt="Cheeseburger">
+                <div class="food-info">
+                    <span class="food-category">International</span>
+                    <h3>Double Cheeseburger</h3>
+                    <p>Double beef patty with cheese and fresh burger toppings.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦9,000</strong>
+                        <button class="add-cart-button" data-id="24" data-name="Double Cheeseburger" data-price="9000" data-image="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="international">
+                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=700" alt="Barbecue">
+                <div class="food-info">
+                    <span class="food-category">International</span>
+                    <h3>BBQ Chicken Platter</h3>
+                    <p>Juicy barbecue chicken served with delicious sides.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦11,000</strong>
+                        <button class="add-cart-button" data-id="25" data-name="BBQ Chicken Platter" data-price="11000" data-image="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- GRILLS AND FAST FOOD -->
+
+            <article class="food-card" data-category="grills">
+                <img src="https://images.unsplash.com/photo-1534790566855-4cb788d389ec?w=700" alt="French Fries">
+                <div class="food-info">
+                    <span class="food-category">Grills & Fast Food</span>
+                    <h3>Crispy French Fries</h3>
+                    <p>Golden crispy fries served fresh and hot.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦3,000</strong>
+                        <button class="add-cart-button" data-id="26" data-name="Crispy French Fries" data-price="3000" data-image="https://images.unsplash.com/photo-1534790566855-4cb788d389ec?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="grills">
+                <img src="https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=700" alt="Chicken Wings">
+                <div class="food-info">
+                    <span class="food-category">Grills & Fast Food</span>
+                    <h3>Spicy Chicken Wings</h3>
+                    <p>Chicken wings coated in our special spicy sauce.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦6,500</strong>
+                        <button class="add-cart-button" data-id="27" data-name="Spicy Chicken Wings" data-price="6500" data-image="https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="grills">
+                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=700" alt="Grilled Chicken">
+                <div class="food-info">
+                    <span class="food-category">Grills & Fast Food</span>
+                    <h3>Whole Grilled Chicken</h3>
+                    <p>Seasoned whole chicken grilled to perfection.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦18,000</strong>
+                        <button class="add-cart-button" data-id="28" data-name="Whole Grilled Chicken" data-price="18000" data-image="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="grills">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=700" alt="Shawarma">
+                <div class="food-info">
+                    <span class="food-category">Grills & Fast Food</span>
+                    <h3>Chicken Shawarma</h3>
+                    <p>Chicken wrap with fresh vegetables and creamy sauce.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦4,500</strong>
+                        <button class="add-cart-button" data-id="29" data-name="Chicken Shawarma" data-price="4500" data-image="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="grills">
+                <img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=700" alt="Grilled Ribs">
+                <div class="food-info">
+                    <span class="food-category">Grills & Fast Food</span>
+                    <h3>BBQ Pork Ribs</h3>
+                    <p>Slow-cooked ribs coated in rich barbecue sauce.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦14,000</strong>
+                        <button class="add-cart-button" data-id="30" data-name="BBQ Pork Ribs" data-price="14000" data-image="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- DESSERTS AND DRINKS -->
+
+            <article class="food-card" data-category="desserts">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700" alt="Chocolate Cake">
+                <div class="food-info">
+                    <span class="food-category">Desserts</span>
+                    <h3>Chocolate Fudge Cake</h3>
+                    <p>Rich chocolate cake with smooth chocolate topping.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦4,000</strong>
+                        <button class="add-cart-button" data-id="31" data-name="Chocolate Fudge Cake" data-price="4000" data-image="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="desserts">
+                <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=700" alt="Ice Cream">
+                <div class="food-info">
+                    <span class="food-category">Desserts</span>
+                    <h3>Vanilla Ice Cream</h3>
+                    <p>Creamy vanilla ice cream served chilled.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦2,500</strong>
+                        <button class="add-cart-button" data-id="32" data-name="Vanilla Ice Cream" data-price="2500" data-image="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="desserts">
+                <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=700" alt="Fruit Salad">
+                <div class="food-info">
+                    <span class="food-category">Desserts</span>
+                    <h3>Fresh Fruit Salad</h3>
+                    <p>A refreshing bowl of assorted fresh fruits.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦3,500</strong>
+                        <button class="add-cart-button" data-id="33" data-name="Fresh Fruit Salad" data-price="3500" data-image="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="desserts">
+                <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=700" alt="Fresh Juice">
+                <div class="food-info">
+                    <span class="food-category">Drinks</span>
+                    <h3>Fresh Fruit Juice</h3>
+                    <p>Refreshing fruit juice served chilled.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦2,000</strong>
+                        <button class="add-cart-button" data-id="34" data-name="Fresh Fruit Juice" data-price="2000" data-image="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="desserts">
+                <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=700" alt="Milkshake">
+                <div class="food-info">
+                    <span class="food-category">Drinks</span>
+                    <h3>Chocolate Milkshake</h3>
+                    <p>Cold, creamy chocolate milkshake.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦3,500</strong>
+                        <button class="add-cart-button" data-id="35" data-name="Chocolate Milkshake" data-price="3500" data-image="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="desserts">
+                <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=700" alt="Doughnuts">
+                <div class="food-info">
+                    <span class="food-category">Desserts</span>
+                    <h3>Fresh Glazed Doughnuts</h3>
+                    <p>Soft doughnuts finished with a sweet glaze.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦2,500</strong>
+                        <button class="add-cart-button" data-id="36" data-name="Fresh Glazed Doughnuts" data-price="2500" data-image="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="desserts">
+                <img src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?w=700" alt="Smoothie">
+                <div class="food-info">
+                    <span class="food-category">Drinks</span>
+                    <h3>Tropical Smoothie</h3>
+                    <p>A refreshing blend of tropical fruits.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦3,000</strong>
+                        <button class="add-cart-button" data-id="37" data-name="Tropical Smoothie" data-price="3000" data-image="https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="desserts">
+                <img src="https://images.unsplash.com/photo-1497636577773-f1231844b336?w=700" alt="Coffee">
+                <div class="food-info">
+                    <span class="food-category">Drinks</span>
+                    <h3>Premium Cappuccino</h3>
+                    <p>Freshly prepared coffee with creamy milk foam.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦3,000</strong>
+                        <button class="add-cart-button" data-id="38" data-name="Premium Cappuccino" data-price="3000" data-image="https://images.unsplash.com/photo-1497636577773-f1231844b336?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="desserts">
+                <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=700" alt="Iced Tea">
+                <div class="food-info">
+                    <span class="food-category">Drinks</span>
+                    <h3>Chilled Iced Tea</h3>
+                    <p>Refreshing iced tea served with ice.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦2,000</strong>
+                        <button class="add-cart-button" data-id="39" data-name="Chilled Iced Tea" data-price="2000" data-image="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="desserts">
+                <img src="https://images.unsplash.com/photo-1570197788417-0e82375c9371?w=700" alt="Parfait">
+                <div class="food-info">
+                    <span class="food-category">Desserts</span>
+                    <h3>Yoghurt Fruit Parfait</h3>
+                    <p>Layered yoghurt, fruits and crunchy toppings.</p>
+                    <div class="food-bottom">
+                        <strong class="food-price">₦4,000</strong>
+                        <button class="add-cart-button" data-id="40" data-name="Yoghurt Fruit Parfait" data-price="4000" data-image="https://images.unsplash.com/photo-1570197788417-0e82375c9371?w=700">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <div id="noFoodFound" style="display:none; text-align:center; padding:30px;">
+            <h3>No meals found.</h3>
+            <p>Try another search or category.</p>
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-content">
+        <h2>THE ROYAL PLATE</h2>
+        <p>Exceptional Taste. Unforgettable Moments.</p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">Our Story</a>
+            <a href="menu.html">Menu</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <p>WhatsApp: 08163254986</p>
+        <p>Email: sunusimuhammadabdulbaki@gmail.com</p>
+
+        <p class="copyright">
+            © <span id="year"></span> THE ROYAL PLATE.
+            Designed by NEXORA STUDIO.
+        </p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
